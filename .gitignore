@@ -1,35 +1,28 @@
 ```
-# VBA specific
-*.vba
-*.bas
-*.frm
-*.cls
-*.vbp
-*.dsr
-
 # Compiled and build artifacts
 *.pyc
-*.class
+__pycache__/
 *.o
+*.obj
+dist/
+build/
+*.class
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
-*.tmp
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-__pycache__/
-dist/
-build/
+venv/
+node_modules/
 target/
 .gradle/
 .mypy_cache/
 .pytest_cache/
+.julia/
+zig*/
 
 # Logs and temp files
 *.log
@@ -40,11 +33,13 @@ target/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
