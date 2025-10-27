@@ -1,1 +1,8 @@
-Nothing should be ignored since the added files are source code files (.m files) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
+
+# Compressed archives
+*.tar.xz
+
+```
