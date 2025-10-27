@@ -1,0 +1,29 @@
+{
+  "status": "success",
+  "data": {
+    "users": [
+      {
+        "id": 1,
+        "name": "Alice Johnson",
+        "email": "alice@example.com",
+        "active": true
+      },
+      {
+        "id": 2,
+        "name": "Bob Smith",
+        "email": "bob@example.com",
+        "active": false
+      },
+      {
+        "id": 3,
+        "name": "Carol Davis",
+        "email": "carol@example.com",
+        "active": true
+      }
+    ],
+    "total_count": 3,
+    "page": 1,
+    "timestamp": "2025-10-27T15:25:47.283896"
+  },
+  "message": "Users retrieved successfully"
+}
