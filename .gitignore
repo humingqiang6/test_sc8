@@ -1,8 +1,36 @@
-```
-# Temp files
-*.tmp
-Makefile_*
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+target/
 
-# Logs
+# Dependencies
+Cargo.lock
+**/target/
+**/Cargo.lock
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Rust-specific
+**/target/
+Cargo.lock
 ```
