@@ -1,8 +1,10 @@
 ```
-# Temp files
-*.tmp
-Makefile_*
+# Configuration and deployment files
+*.yml
+*.yaml
 
-# Logs
-*.log
+# Serverless framework
+.serverless/
+.sls/
+serverless-state.json
 ```
