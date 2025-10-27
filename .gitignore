@@ -1,8 +1,19 @@
 ```
-# System files
-*.tmp
-*.swp
+# Compiled and build artifacts
+*.pl~
 
-# PowerShell/Windows specific
-*.ps1
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
