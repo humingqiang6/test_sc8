@@ -1,11 +1,8 @@
 ```
 # Compiled and build artifacts
+*.s
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
 *.out
 
 # Dependencies
@@ -24,20 +21,26 @@ target/
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
