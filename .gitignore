@@ -1,1 +1,40 @@
-Nothing to output - the added file 'hello_world_12345.html' is a source code file and should not be ignored.
+```
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dylib
+*.jl.dll
+*.jl.lib
+
+# Dependencies
+.julia/
+.julia-compiled/
+
+# Build artifacts
+build/
+dist/
+lib/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
