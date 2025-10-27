@@ -1,10 +1,1 @@
-```
-# Configuration and deployment files
-*.yml
-*.yaml
-
-# Serverless framework
-.serverless/
-.sls/
-serverless-state.json
-```
+Nothing should be ignored based on the provided file changes. The list contains only a single HTML file (`hello_67890.html`) which is a source file and should not be added to .gitignore.
