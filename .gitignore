@@ -1,34 +1,35 @@
-```
+# Project-specific ignores
+tasklist_*.md
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
-dist/
-build/
-*.class
+*.out
 *.exe
 *.dll
 *.so
 *.a
-*.out
 
 # Dependencies
 .venv/
 venv/
 node_modules/
+dist/
+build/
 target/
 .gradle/
 .mypy_cache/
 .pytest_cache/
-.julia/
-zig*/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
+*.bak
+*.~*
 
 # Environment
 .env
@@ -41,9 +42,18 @@ zig*/
 *.swp
 *.swo
 
-# System files
+# System
 .DS_Store
 Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+Network Trash Folder
+Temporary Items
+.apdisk
 
 # Coverage
 coverage/
@@ -73,4 +83,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
