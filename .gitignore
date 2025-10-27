@@ -1,8 +1,1 @@
-```
-# System files
-*.tmp
-*.swp
-
-# PowerShell/Windows specific
-*.ps1
-```
+Nothing needs to be added to the .gitignore file based on the provided changes. The added files (django_view.py, generate_random_view.py, t5dxsty1rb.py) are Python source code files that should be tracked in version control.
