@@ -1,8 +1,1 @@
-```
-# Temp files
-*.tmp
-Makefile_*
-
-# Logs
-*.log
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a Kotlin source file (.kt) which should not be ignored.
