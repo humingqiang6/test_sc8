@@ -1,54 +1,109 @@
 ```
-# Compiled and build artifacts
-*.o
+# Compiled files
+*.csproj.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
 *.obj
-*.exe
+*.log
+*.pch
+*.ilk
+*.exp
+*.lib
 *.dll
 *.so
-*.a
+*.dylib
+*.exe
 *.out
+*.o
+*.class
+*.pyc
+*.pyo
+*.pyd
+*.jar
+*.war
+*.ear
+*.swp
+*.swo
+*.tmp
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Build directories
+bin/
+obj/
+out/
 dist/
 build/
 target/
-.gradle/
+release/
+debug/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Dependencies
+node_modules/
+vendor/
+packages/
+lib/
+deps/
+.npm/
+.yarn/
+bower_components/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV/
+env.bak/
+venv.bak/
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+.venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/modules/
+*.sublime-workspace
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
 
-# Compressed files
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.nupkg
+*.snupkg
 *.zip
-*.gz
 *.tar
-*.tgz
+*.gz
 *.bz2
 *.xz
 *.7z
@@ -67,4 +122,162 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Environment variable configuration file
+.env
+.env.local
+.env.*
+!.env.example
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
+.grunt
+
+# Bower dependency directory (https://bower.io/)
+bower_components/
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons (https://nodejs.org/api/addons.html)
+build/Release
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript v1 declaration files
+typings/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env.test
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+out/
+
+# Nuxt.js build / generate output
+.nuxt
+dist/
+
+# Gatsby files
+.cache/
+public/
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores additional temporary runtime files
+*.tmp
+
+# TypeScript output
+lib/
+dist/
+out/
+out-tsc/
+
+# System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# JetBrains IDE
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# C#
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.log
+*.pch
+*.ilk
+*.exp
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.out
+*.o
+*.class
+*.pyc
+*.pyo
+*.pyd
+*.jar
+*.war
+*.ear
+*.swp
+*.swo
+*.tmp
 ```
