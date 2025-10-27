@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Kotlin source file (.kt) which should not be ignored.
+Nothing should be ignored since the changes only include Lua source files (.lua) which are source code files.
