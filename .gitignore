@@ -1,56 +1,33 @@
 ```
-# VBA specific
-*.vba
-*.bas
-*.frm
-*.cls
-*.vbp
-*.dsr
-
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-*.tmp
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
+# Zig build artifacts and dependencies
+zig-*/
 build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+dist/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Temporary build files
+*.zig-cache/
+zig-cache/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
@@ -78,4 +55,5 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
 ```
