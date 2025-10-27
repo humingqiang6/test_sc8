@@ -1,207 +1,70 @@
 ```
-# Ruby specific
-*.rbx
-*.rbc
-*.so
-*.o
-*.pyc
-*.pyo
-*.pyd
-*.class
-*.jar
-*.war
-*.ear
-*.dll
-*.so
-*.dylib
-*.exe
-*.out
-
-# Dependencies
-vendor/bundle/
-.bundle/
-lib/bundler/man/
-
-# System files
-.DS_Store
-Thumbs.db
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Icon?
-Network Trash Folder
-Temporary Items
-.Trash-*
-
-# Logs
-*.log
-*.pid
-*.seed
-*.pem
-
-# Environment
-.env
-.env.local
-.env.*
-!.env.example
-
-# Coverage
-coverage/
-*.gcov
-*.lcov
-*.profraw
-
-# Testing
-test/reports/
-*.gem
-*.rbc
-*.svn*
-
-# Documentation
-doc/
-docs/
-
-# Backup
-*~
-*.bak
-*.swp
-*.swo
-
-# Build artifacts
-build/
-dist/
-target/
-*.gem
-*.tar.gz
-*.zip
-*.jar
-*.war
-*.ear
-*.dll
-*.so
-*.dylib
-*.exe
-*.out
+# Compiled and build artifacts
 *.o
 *.obj
-*.pyc
-*.pyo
-*.pyd
-*.class
-*.jar
-*.war
-*.ear
+*.exe
 *.dll
 *.so
-*.dylib
-*.exe
+*.a
 *.out
 
 # Dependencies
 node_modules/
-vendor/
-tmp/
-temp/
-.DS_Store
-Thumbs.db
-.byebug_history
-.rubocop.yml
-.rubocop
-.rubycritic
-.ruby-gemset
-.ruby-version
-.bundle
-.Gemfile.lock
-.gem
-.gemspec
-*.gem
-*.rbc
-*.svn*
-*~
-*.bak
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Icon?
-Network Trash Folder
-Temporary Items
-.Trash-*
-
-# Logs
-log/
-*.log
-tmp/log/
-tmp/pids/
-tmp/cache/
-tmp/sockets/
-tmp/.gitkeep
-public/system/
 
 # Environment
 .env
 .env.local
-.env.*
-!.env.example
+*.env.*
 
-# Coverage
-coverage/
-*.gcov
-*.lcov
-*.profraw
-
-# Testing
-test/reports/
-spec/reports/
-.rspec
-spec/examples.txt
-spec/spec.opts
-
-# Editor
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
+
+# System files
 .DS_Store
 Thumbs.db
 
-# Ruby specific
-*.rbc
-capybara-*.html
-.rspec
-*.sassc
-.sass-cache
-/.bundle
-/lib/bundler/man/
-/.yardoc
-/_yardoc
-/doc/
-/rdoc
-/.rbx
-/spec/reports/
-*.fixed
-Guardfile
-.rvmrc
-*.gem
-*.rbc
-*.svn*
-*~
-*.bak
-*.swp
-*.swo
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Icon?
-Network Trash Folder
-Temporary Items
-.Trash-*
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
