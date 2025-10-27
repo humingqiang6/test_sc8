@@ -1,207 +1,70 @@
 ```
-# Ruby specific
-*.rbx
-*.rbc
-*.so
-*.o
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-*.class
-*.jar
-*.war
-*.ear
-*.dll
-*.so
-*.dylib
-*.exe
+__pycache__/
+*.o
+*.obj
 *.out
+*.so
+*.dll
+*.exe
 
 # Dependencies
-vendor/bundle/
-.bundle/
-lib/bundler/man/
+.venv/
+venv/
+node_modules/
+.julia/
+.julia-*/
+build/
+dist/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Icon?
-Network Trash Folder
-Temporary Items
-.Trash-*
-
-# Logs
-*.log
-*.pid
-*.seed
-*.pem
-
-# Environment
-.env
-.env.local
-.env.*
-!.env.example
 
 # Coverage
 coverage/
-*.gcov
-*.lcov
-*.profraw
+htmlcov/
+.coverage
 
-# Testing
-test/reports/
-*.gem
-*.rbc
-*.svn*
-
-# Documentation
-doc/
-docs/
-
-# Backup
-*~
-*.bak
-*.swp
-*.swo
-
-# Build artifacts
-build/
-dist/
-target/
-*.gem
-*.tar.gz
+# Compressed files
 *.zip
-*.jar
-*.war
-*.ear
-*.dll
-*.so
-*.dylib
-*.exe
-*.out
-*.o
-*.obj
-*.pyc
-*.pyo
-*.pyd
-*.class
-*.jar
-*.war
-*.ear
-*.dll
-*.so
-*.dylib
-*.exe
-*.out
-
-# Dependencies
-node_modules/
-vendor/
-tmp/
-temp/
-.DS_Store
-Thumbs.db
-.byebug_history
-.rubocop.yml
-.rubocop
-.rubycritic
-.ruby-gemset
-.ruby-version
-.bundle
-.Gemfile.lock
-.gem
-.gemspec
-*.gem
-*.rbc
-*.svn*
-*~
-*.bak
-*.swp
-*.swo
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Icon?
-Network Trash Folder
-Temporary Items
-.Trash-*
-
-# Logs
-log/
-*.log
-tmp/log/
-tmp/pids/
-tmp/cache/
-tmp/sockets/
-tmp/.gitkeep
-public/system/
-
-# Environment
-.env
-.env.local
-.env.*
-!.env.example
-
-# Coverage
-coverage/
-*.gcov
-*.lcov
-*.profraw
-
-# Testing
-test/reports/
-spec/reports/
-.rspec
-spec/examples.txt
-spec/spec.opts
-
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# Ruby specific
-*.rbc
-capybara-*.html
-.rspec
-*.sassc
-.sass-cache
-/.bundle
-/lib/bundler/man/
-/.yardoc
-/_yardoc
-/doc/
-/rdoc
-/.rbx
-/spec/reports/
-*.fixed
-Guardfile
-.rvmrc
-*.gem
-*.rbc
-*.svn*
-*~
-*.bak
-*.swp
-*.swo
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Icon?
-Network Trash Folder
-Temporary Items
-.Trash-*
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
