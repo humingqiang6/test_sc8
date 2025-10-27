@@ -1,8 +1,4 @@
 ```
-# System files
-*.tmp
-*.swp
-
-# PowerShell/Windows specific
-*.ps1
+# Compiled and build artifacts
+*.ex
 ```
