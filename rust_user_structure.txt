@@ -1,0 +1,30 @@
+Структура данных пользователя в Rust:
+
+#[derive(Debug, Clone, Serialize)]
+struct User {
+    name: String,
+    age: u32,
+}
+
+fn main() {
+    let user = User {
+        name: String::from("John Doe"),
+        age: 30,
+    };
+    
+    // Генерация случайного имени файла
+    let random_suffix: u32 = rand::random();
+    let filename = format!("user_data_{}.json", random_suffix);
+    
+    // Сохранение в файл
+    let serialized = serde_json::to_string_pretty(&user).unwrap();
+    std::fs::write(&filename, serialized).expect("Unable to write to file");
+    
+    println!("User data saved to file: {}", filename);
+}
+
+Пояснение:
+- Структура User имеет два поля: name (String) и age (u32)
+- Создается экземпляр структуры с тестовыми данными
+- Генерируется случайное имя файла
+- Данные пользователя сериализуются в JSON и сохраняются в файл
