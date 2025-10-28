@@ -1,28 +1,31 @@
 ```
-# Dart/Flutter
-.dart_tool/
-.packages
-.pub/
-build/
-*.dart.js
-*.dart.js.map
-*.pbenum.dart
-*.pb.dart
-*.pb.g.dart
-*.pbenum.g.dart
-*.pbjson.g.dart
-*.pbserver.g.dart
+# Compiled files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-**/logs
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Build artifacts
+build/
+dist/
+target/
+out/
 ```
