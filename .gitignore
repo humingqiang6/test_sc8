@@ -1,37 +1,26 @@
-```typescript
-# Compiled and build artifacts
-*.js
-*.tsbuildinfo
-dist/
+```
+# Dart tooling
+.dart_tool/
+# Package dependencies
+pubspec.lock
+# Generated files
+*.g.dart
+*.freezed.dart
+# Build outputs
 build/
-coverage/
-
-# Dependencies
-node_modules/
-.pnp.cjs
-.pnp.loader.mjs
-
-# Logs and temp files
+dist/
+# Logs
 *.log
-*.tmp
-*.swp
-
 # Environment
 .env
 .env.local
-.env.*
-
-# Editors
+*.env.*
+# Editor
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# OS generated files
+# OS
 .DS_Store
 Thumbs.db
-
-# TypeScript specific
-*.d.ts
-*.map
 ```
