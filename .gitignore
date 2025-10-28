@@ -1,1 +1,9 @@
-(user-profile-component-8f3a9b.ts)
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files that might contain sensitive data
+*server_config_*.json
+```
