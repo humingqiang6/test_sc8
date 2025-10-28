@@ -1,19 +1,25 @@
 ```
-# Compiled and build artifacts
+# Compiled files
+*.beam
 *.o
 *.obj
-*.out
+
 # Dependencies
-vendor/
+.rebar3/
+_erl_types/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+
 # Environment
 .env
 .env.local
 *.env.*
-# Editors
-.vscode/
-.idea/
 ```
