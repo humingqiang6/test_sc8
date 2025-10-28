@@ -1,1 +1,45 @@
-Nothing should be ignored since the changes only include Lua source files (.lua) which are source code files.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.exe
+
+# Dependencies
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# System files
+.DS_Store
+Thumbs.db
+```
