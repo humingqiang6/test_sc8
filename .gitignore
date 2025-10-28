@@ -1,14 +1,15 @@
 ```
-# Erlang/OTP specific ignores
-*.beam
-*.app
-*.appup
-*.rel
-*.script
-*.boot
-*.dump
-*.plt
-.erlang.cookie
-.rebar3/
-ebin/
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
