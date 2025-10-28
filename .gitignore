@@ -1,21 +1,28 @@
 ```
-# Compiled and build artifacts
-*.pp
-
-# Dependencies
-# (no dependency directories detected in changes)
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dart/Flutter
+.dart_tool/
+.packages
+.pub/
+build/
+*.dart.js
+*.dart.js.map
+*.pbenum.dart
+*.pb.dart
+*.pb.g.dart
+*.pbenum.g.dart
+*.pbjson.g.dart
+*.pbserver.g.dart
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
+**/logs
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
