@@ -1,5 +1,4 @@
-```
-zig-cache/
-zig-out/
-*.zig-cache
+```thrift
+# Generated code from Thrift
+gen-*/
 ```
