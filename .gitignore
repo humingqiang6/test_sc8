@@ -1,4 +1,32 @@
 ```
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+.Rprofile.swp
+*.Rproj
+*.Rhistory
+*.RData
+
 # Compiled and build artifacts
-*.v
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+library/
+lib/
+libs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rproj.user/
+.Rapp.history
+.Ruserdata/
 ```
