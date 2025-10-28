@@ -1,5 +1,17 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
+# Dependencies
+deps/
+_build/
+# Logs and temp files
+*.log
 *.tmp
-tmp.*
+*.swp
+# Editors
+.vscode/
+.idea/
 ```
