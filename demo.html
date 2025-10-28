@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旋转动画演示</title>
+    <link rel="stylesheet" href="rotate-animation.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        
+        .demo-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            margin: 20px;
+        }
+        
+        .demo-item {
+            text-align: center;
+        }
+        
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>旋转动画演示</h1>
+    
+    <div class="demo-container">
+        <div class="demo-item">
+            <h3>旋转圆圈动画</h3>
+            <div class="spinner"></div>
+        </div>
+        
+        <div class="demo-item">
+            <h3>3D旋转立方体</h3>
+            <div class="cube" style="background: linear-gradient(45deg, red, blue);"></div>
+        </div>
+        
+        <div class="demo-item">
+            <h3>旋转文字</h3>
+            <div class="rotating-text">旋转文字</div>
+        </div>
+    </div>
+</body>
+</html>
