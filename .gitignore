@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file `byhdxwptg2fi.component.ts` appears to be a TypeScript source file that should be tracked in version control.
+(service-config.yaml is a source/config file, so no ignores needed)
+
+```yaml
+
+```
