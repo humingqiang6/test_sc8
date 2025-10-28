@@ -1,28 +1,26 @@
-```lua
--- Lua build artifacts and temporary files
-*.luac
-*.out
-*.tmp
-*.log
+```
+# Compiled and build artifacts
+*.beam
+*.app
+ebin/
+*.o
+*.obj
 
--- Environment and configuration files
+# Dependencies
+deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
-
--- Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
--- Dependency directories
-lua_modules/
-luarocks/
-build/
-dist/
-
--- System files
-.DS_Store
-Thumbs.db
 ```
