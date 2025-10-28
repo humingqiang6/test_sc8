@@ -1,105 +1,53 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Configuration files
+*.yaml
+*.yml
 
-# Logs
-*.log
-
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Dependencies
 node_modules/
-venv/
 .venv/
+venv/
 __pycache__/
-*.egg-info/
+.mypy_cache/
+.pytest_cache/
 dist/
 build/
 target/
 .gradle/
-.cargo/
-.npm/
-.yarn/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Python specific
+# Compiled files
 *.pyc
-*.pyo
-*.pyd
-.Python
+*.class
+*.o
+*.exe
+*.dll
 *.so
-*.egg
-*.zip
-*.tar.gz
-*.whl
+*.a
+*.obj
+*.out
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
-.pytest_cache/
-.mypy_cache/
-
-# JavaScript/Node specific
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-*.min.js
-*.min.css
-
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-*.war
-target/
-.gradle/
-build/
-
-# C/C++ specific
-*.o
-*.obj
-*.a
-*.lib
-*.so
-*.dll
-*.exe
-*.out
-*.dynlib
-*.dylib
-
-# Go specific
-*.exe
-*.dll
-*.so
-*.dylib
-*.test
-*.prof
-vendor/
-
-# Ruby specific
-*.gem
-*.rbc
-.bundle/
-vendor/bundle/
-.ruby-version
-.rbenv-vars
 
 # Compressed files
 *.zip
