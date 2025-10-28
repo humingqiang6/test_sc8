@@ -1,9 +1,1 @@
-```
-# Configuration files
-*.ini
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+Nothing should be ignored since only a Fortran source file (.f90) was added, which is a source code file and not a build artifact, dependency, or temporary file.
