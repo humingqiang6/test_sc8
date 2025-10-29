@@ -1,27 +1,24 @@
 ```
-# Kubernetes/YAML related
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
 
-# If this is a Node.js project deployment
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.env
-.env.local
+# Dependencies
+ebin/
+deps/
 
-# Editor/IDE files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
+# Environment
+.env
+.env.local
+*.env.*
 ```
