@@ -1,1 +1,8 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'load_and_summarize.r' is a source code file that should be tracked in version control.
+```
+# Kubernetes config files
+*.yaml
+*.yml
+
+# Keep the generated k8s file out of version control
+k8s-service-*.yaml
+```
