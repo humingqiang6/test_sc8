@@ -1,9 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.temp
-tmp.*
-
-# SQL temporary files
-*.sql
-```
+Nothing to output - the added file 'hello_world.adb' is a source code file (.adb is an Ada source file) and no build artifacts, dependencies, or temporary files were included in the changes.
