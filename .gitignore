@@ -1,1 +1,17 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Python source file (.py) which should not be ignored.
+```
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
