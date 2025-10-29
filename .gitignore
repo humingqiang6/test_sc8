@@ -1,66 +1,27 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
+*.nimble
+*.nims
 *.so
-*.a
+*.dll
+*.exe
+*.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
+.nimble/
+nimcache/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-.DS_Store
-Thumbs.db
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 .env.*
-!.env.example
-
-# Distribution / packaging
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-
-# System
-.DS_Store
-Thumbs.db
 ```
