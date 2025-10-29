@@ -1,11 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.temp
-
-# JSON files that appear to be temporary/random
-random_*.json
-
-# Logs
-*.log
-```
+(user_interface_7x9k2m.ts is a source file, no build artifacts, dependencies, or temp files in the changes)
