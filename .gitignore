@@ -1,31 +1,44 @@
 ```
-# Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.o
-*.obj
-*.out
-*.a
-*.lib
-*.dll
-*.exe
+# Configuration files
+*.ini
 
-# Dependencies
-.nimble/
-nimcache/
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
 .env
 .env.local
-*.env.*
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Build directories
+dist/
+build/
+target/
+.out
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
