@@ -1,8 +1,37 @@
 ```
-# Kubernetes config files
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.ex
+*.exs
+compile_info_*.ex
+compiler_macro.ex
+compiler_macro_lib.ex
+final_macro.ex
 
-# Keep the generated k8s file out of version control
-k8s-service-*.yaml
+# Elixir specific
+ebin/
+_build/
+deps/
+*.beam
+*.app
+*.ez
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
