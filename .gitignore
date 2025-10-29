@@ -1,14 +1,4 @@
 ```
-# Erlang/OTP specific ignores
-*.beam
-*.app
-*.appup
-*.rel
-*.script
-*.boot
-*.dump
-*.plt
-.erlang.cookie
-.rebar3/
-ebin/
+# Compiled and build artifacts
+*.ex
 ```
