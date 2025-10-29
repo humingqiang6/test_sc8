@@ -1,32 +1,25 @@
 ```
-# Configuration and temporary files
-*.ini
-*.tmp
+# Compiled and build artifacts
+*.beam
+*.app
+ebin/
+_build/
+
+# Dependencies
+rebar3
+.erlang.cookie
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Editors
+.vscode/
+.idea/
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Build and distribution
-dist/
-build/
-*.out
 ```
