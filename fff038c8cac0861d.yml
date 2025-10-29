@@ -1,0 +1,9 @@
+---
+- name: Copy file using Ansible
+  hosts: localhost
+  tasks:
+    - name: Copy file from source to destination
+      copy:
+        src: /path/to/source/file.txt
+        dest: /path/to/destination/file.txt
+        mode: '0644'
