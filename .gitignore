@@ -1,15 +1,8 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+# JSON files that appear to be API responses or data files
+*.json
+
+# If these are temporary/api response files, ignore them
+api_response.json
+wWzmf7PiAQt0.json
 ```
