@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.ml) without any build artifacts, dependencies, or temporary files.
+Nothing to output - the added files are both Python source files (.py) which should not be ignored.
