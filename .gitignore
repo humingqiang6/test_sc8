@@ -1,3 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The file `is_even.pl` is a source code file (Perl script) that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would require ignoring.
-
-Therefore, the .gitignore file remains empty.
+```
+# Configuration files
+*.hcl
+```
