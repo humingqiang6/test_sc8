@@ -1,8 +1,29 @@
 ```
-# System files
+# Compiled and build artifacts
+*.rs.bk
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+target/
+
+# Dependencies
+Cargo.lock
+vendor/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# PowerShell/Windows specific
-*.ps1
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
