@@ -1,1 +1,11 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Python source file (.py) which should not be ignored.
+```
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.lock.hcl
+*.backup
+```
