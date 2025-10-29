@@ -1,4 +1,35 @@
 ```
-# Compiled files
-*.class
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+*.gem
+*.lock
+*.out
+*.pid
+*.seed
+*.prof
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build directories
+build/
+dist/
+target/
 ```
