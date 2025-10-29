@@ -1,28 +1,7 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Backup files
+*.bak
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Test files
-*.py~test*
-test_*.py
+# Shell scripts (if they contain sensitive info)
+*.sh
 ```
