@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.ex
-```
+Nothing to output - the change list contains only a single HTML file (gallery_grid_2025.html) which is a source file and should not be ignored.
