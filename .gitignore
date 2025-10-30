@@ -1,48 +1,42 @@
 ```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
 # Dependencies
 node_modules/
-
-# Package manager
-package-lock.json
-
-# Logs
-*.log
-
-# Environment
+venv/
+.venv/
 .env
 .env.local
-.env.*
+*.env.*
 
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-
-# Build artifacts
-dist/
-build/
-target/
-*.out
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
 
 # Coverage
 coverage/
 htmlcov/
-*.coverage
+.coverage
 
 # Compressed files
 *.zip
@@ -67,11 +61,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Other common ignores
-*.tmp
-*.temp
-*.log
-.DS_Store
-Thumbs.db
 ```
