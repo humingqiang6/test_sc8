@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files are all `.m` files which appear to be source code files (likely MATLAB/Octave files), and there are no build artifacts, dependencies, or temporary files in the change list.
+```
+# Database dump files
+*.sql
+```
