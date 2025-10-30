@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.r
-```
+Nothing should be ignored based on the provided file changes. The only added file is `RandomController.cs`, which appears to be a source code file that should be tracked in version control.
