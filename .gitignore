@@ -1,34 +1,5 @@
-```
-# Temporary user data files
-*.json
+*.lua~*
+*.luac
+.luacache
 
-# Rust build artifacts
-target/
-Cargo.lock
-
-# Python build artifacts
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Logs
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+# Keep the added lua file - it's source code, not an artifact
