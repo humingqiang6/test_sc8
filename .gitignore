@@ -1,8 +1,5 @@
-```
-# JSON files that appear to be API responses or data files
-*.json
+(image_script.py and x015a168u2.jpg are source files and an image file, both of which should not be ignored)
 
-# If these are temporary/api response files, ignore them
-api_response.json
-wWzmf7PiAQt0.json
+```python
+
 ```
