@@ -1,6 +1,17 @@
 ```
-# PowerShell session files
-*.ps1
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.exe
+
+# Dependencies
+build/
+dist/
+*.so
+*.dylib
+*.dll
 
 # Logs and temp files
 *.log
@@ -10,4 +21,49 @@
 # Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage.*
+.nox/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Fortran specific
+*.mod
+*.smod
+*.i90
+*.f90~
+
+# General build directories
+target/
+out/
+bin/
+obj/
+lib/
+tmp/
+temp/
+.DS_Store
+Thumbs.db
 ```
