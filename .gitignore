@@ -1,9 +1,1 @@
-```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfvars
-```
-terraform_1.6.0_linux_amd64.zip
+Nothing should be ignored in this case, as the added files are a Python source file and an image file, which are both legitimate project files that should be tracked in version control.
