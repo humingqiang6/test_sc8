@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dados data_criacao="2025-10-30T07:47:24.217905" versao="1.0" fonte="script_automatico" id_unico="yvmjzaZLlE">
+    <pessoa id="1" metadado_data_criacao="2025-10-30T07:47:24.217905" metadado_versao="1.0" metadado_fonte="script_automatico" metadado_id_unico="yvmjzaZLlE">
+        <nome metadado_data_criacao="2025-10-30T07:47:24.217905" metadado_versao="1.0" metadado_fonte="script_automatico" metadado_id_unico="yvmjzaZLlE">João Silva</nome>
+        <idade metadado_data_criacao="2025-10-30T07:47:24.217905" metadado_versao="1.0" metadado_fonte="script_automatico" metadado_id_unico="yvmjzaZLlE">30</idade>
+    </pessoa>
+    <pessoa id="2" metadado_data_criacao="2025-10-30T07:47:24.217905" metadado_versao="1.0" metadado_fonte="script_automatico" metadado_id_unico="yvmjzaZLlE">
+        <nome metadado_data_criacao="2025-10-30T07:47:24.217905" metadado_versao="1.0" metadado_fonte="script_automatico" metadado_id_unico="yvmjzaZLlE">Maria Oliveira</nome>
+        <idade metadado_data_criacao="2025-10-30T07:47:24.217905" metadado_versao="1.0" metadado_fonte="script_automatico" metadado_id_unico="yvmjzaZLlE">25</idade>
+    </pessoa>
+</dados>
