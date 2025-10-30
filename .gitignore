@@ -1,14 +1,9 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Executables
+max_finder
 
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Output files
+*.txt
+!*.txt
+output_*.txt
 ```
