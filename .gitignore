@@ -1,18 +1,21 @@
 ```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
+*.pyc
+__pycache__/
+*.log
 *.tmp
 *.swp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+.DS_Store
+Thumbs.db
 .env
 .env.local
 *.env.*
+.vscode/
+.idea/
+dist/
+build/
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
 ```
