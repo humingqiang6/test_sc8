@@ -1,36 +1,30 @@
-```rust
+```
 # Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
 *.o
 *.obj
-*.exe
-*.dll
 *.so
+*.dll
 *.a
 *.out
-target/
-
+build/
 # Dependencies
-Cargo.lock
-**/target/
-**/Cargo.lock
-
+.gradle/
+node_modules/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
 # Environment
 .env
 .env.local
 *.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Rust-specific
-**/target/
-Cargo.lock
+__pycache__/
+*.pyc
 ```
