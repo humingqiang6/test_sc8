@@ -1,4 +1,20 @@
 ```
-# SQL files that appear to be generated/test data
-*_users_*.sql
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rprofile.swp
+.Rapp.history
+.Rbuildignore
+*.[0-9].Rout
+*.Rout.fail
+*.Rout.save
+*.[0-9].Rout.save
+*.Rcheck/
+```
+
+Wait, let me reconsider - the change list only contains `histogram_function.R` (R source file) and `README.md` (markdown file), which are both source/config files. There are no build artifacts, dependencies, or temp files in the changes.
+
+```
+
 ```
