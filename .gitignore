@@ -1,7 +1,26 @@
 ```
-# Executables
-max_finder
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.out
 
-# Temporary result files
-*.txt
+# Dependencies
+*.m
+*.mat
+*.fig
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# MATLAB specific
+*.fig
+*.mat
+*.mex*
 ```
