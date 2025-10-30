@@ -1,15 +1,5 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+# Process and service monitoring files
+running_processes_*.txt
+running_services_*.txt
 ```
