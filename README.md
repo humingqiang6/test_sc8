@@ -1,3 +1,24 @@
+# Ansible Variables to Random Filename
+
+This project demonstrates how to define variables in an Ansible playbook and save them to a file with a random name.
+
+## Ansible Playbook
+
+The Ansible playbook (`playbook.yml`):
+
+1. Defines several variables of different types (string, integer, list, dictionary)
+2. Generates a random filename using the `random` filter
+3. Saves the variables to a file with the random name in `/tmp/`
+4. Confirms the file was created and displays the content
+
+## Running the playbook
+
+```bash
+ansible-playbook playbook.yml
+```
+
+The playbook will create a file with a name like `/tmp/ansible_random_file_XXXXX.txt` where XXXXX is a random number.
+
 # Elixir 宏示例：编译时信息收集器
 
 这个项目演示了如何定义一个Elixir宏来收集编译时信息并将其保存到随机命名的.ex文件中。
