@@ -1,28 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# CI/CD
+.gitlab-ci.yml
 
-# Dependencies
-*.mod
-*.smod
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Configuration files
+*.yml
+*.yaml
 ```
