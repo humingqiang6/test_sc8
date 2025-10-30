@@ -1,28 +1,60 @@
-```lua
--- Lua build artifacts and temporary files
-*.luac
-*.out
-*.tmp
+```
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
 *.log
 
--- Environment and configuration files
+# Environment
 .env
 .env.local
 *.env.*
 
--- Editor/IDE files
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
--- Dependency directories
-lua_modules/
-luarocks/
-build/
+# Build artifacts
 dist/
+build/
+*.egg-info/
+.coverage
+coverage/
+htmlcov/
 
--- System files
+# System files
 .DS_Store
 Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
