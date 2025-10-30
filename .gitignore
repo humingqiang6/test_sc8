@@ -1,1 +1,9 @@
-Nothing to output - the added files are both Python source files (.py) which should not be ignored.
+```
+# Temporary and build scripts
+*.sh.swp
+*.sh~
+*.tmp
+
+# Logs
+*.log
+```
