@@ -1,29 +1,72 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 *.swo
 
-# Shell script backups
-*~
-*.bak
-*.backup
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# IDE/Editor files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
+# Build directories
+build/
+dist/
+target/
+out/
+
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# General
 .DS_Store
 Thumbs.db
 ```
