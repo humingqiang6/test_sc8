@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root id="dn0yfzux" modified="2025-10-30T18:04:47.616411" metadata_version="1.0" source="python_script">
+    <person id="lhfgegm3" modified="2025-10-30T18:04:47.616424" metadata_version="1.0" source="python_script">
+        <name id="0ffmroa4" modified="2025-10-30T18:04:47.616429" metadata_version="1.0" source="python_script">João Silva</name>
+        <age id="ql9yakux" modified="2025-10-30T18:04:47.616434" metadata_version="1.0" source="python_script">30</age>
+        <city id="iq0p18rw" modified="2025-10-30T18:04:47.616438" metadata_version="1.0" source="python_script">São Paulo</city>
+    </person>
+    <person id="3x8eyx3j" modified="2025-10-30T18:04:47.616441" metadata_version="1.0" source="python_script">
+        <name id="5t35p6bp" modified="2025-10-30T18:04:47.616444" metadata_version="1.0" source="python_script">Maria Oliveira</name>
+        <age id="0lhxzqwn" modified="2025-10-30T18:04:47.616448" metadata_version="1.0" source="python_script">25</age>
+        <city id="nfpgxpe5" modified="2025-10-30T18:04:47.616451" metadata_version="1.0" source="python_script">Rio de Janeiro</city>
+    </person>
+</root>

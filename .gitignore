@@ -1,48 +1,45 @@
 ```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+
 # Dependencies
+.venv/
+venv/
 node_modules/
+dist/
+build/
 
-# Package manager
-package-lock.json
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
-
-# Temp files
-*.tmp
-*.swp
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 
-# Build artifacts
-dist/
-build/
-target/
-*.out
-
-# Python
-__pycache__/
+# Python specific
 *.pyc
 *.pyo
 *.pyd
 .Python
 *.so
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
+*.egg-info/
+.eggs/
 
 # Compressed files
 *.zip
@@ -68,10 +65,14 @@ htmlcov/
 *.tar.xz
 *.tar.zst
 
-# Other common ignores
-*.tmp
-*.temp
-*.log
+# System files
 .DS_Store
 Thumbs.db
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.cache/
+target/
+.gradle/
 ```
