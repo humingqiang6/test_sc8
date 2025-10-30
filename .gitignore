@@ -1,4 +1,23 @@
 ```
-*.txt
-swap_result_*.txt
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
 ```
