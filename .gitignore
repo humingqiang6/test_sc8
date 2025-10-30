@@ -1,10 +1,11 @@
 ```
-# Dependencies
-node_modules/
+# Compiled and build artifacts
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
+*.swp
+*.log
 
 # Environment
 .env
