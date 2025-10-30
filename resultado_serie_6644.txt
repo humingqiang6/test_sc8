@@ -1,0 +1,1 @@
+Suma de los primeros 10 términos de la serie: 1.998046875
