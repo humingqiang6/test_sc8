@@ -1,19 +1,25 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Rust-specific ignores
+target/
+Cargo.lock
+
+# User data files
+user_data_*.json
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
