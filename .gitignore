@@ -1,4 +1,4 @@
 ```
-# Compiled and build artifacts
-*.proto
+# PowerShell session files
+*.ps1
 ```
