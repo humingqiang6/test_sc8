@@ -1,8 +1,29 @@
 ```
-# XML files
-*.xml
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.p6c
+*.nqp
 
-# Environment and config files that might be generated
-TVkuyAHAHYr0.xml
-app-config.xml
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+cpan/
+local/
 ```
