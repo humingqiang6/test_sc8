@@ -1,4 +1,17 @@
 ```
 # Compiled and build artifacts
-*.r
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Generated files
+*.png
 ```
