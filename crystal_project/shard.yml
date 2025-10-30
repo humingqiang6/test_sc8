@@ -1,0 +1,18 @@
+name: random_crystal_app
+version: 0.1.0
+
+dependencies:
+  # Example dependencies you might use
+  # comment out or add actual dependencies as needed
+  # http_client:
+  #   github: your/repo
+  #   version: ~> 1.0
+
+targets:
+  random_program:
+    main: src/random_program.cr
+
+authors:
+  - Your Name <your.email@example.com>
+
+license: MIT
