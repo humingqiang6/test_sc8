@@ -1,5 +1,4 @@
 ```
-# Zig compiler and related artifacts
-zig-*/
+# Compiled and build artifacts
+*.r
 ```
-zig.tar.xz
