@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Kotlin source file (.kt) which should not be ignored.
+Nothing needs to be added to .gitignore for this change list. The added file `inheritance_example_4829.cpp` is a source code file that should be tracked in version control.
