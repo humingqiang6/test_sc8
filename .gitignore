@@ -2,20 +2,17 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.exe
-*.dll
-*.so
-*.a
 *.out
-
-# Dependencies
-*.mod
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -24,4 +21,21 @@
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```
