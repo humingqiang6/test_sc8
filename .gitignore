@@ -1,5 +1,38 @@
-(button-shadow-style-34782.css is a source file, so no .gitignore needed)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-```css
+# Dependencies
+target/
+lib_managed/
+project/target/
+*.lock
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# SBT specific
+lib_managed/
+project/project/
+*.iml
+*.ipr
+*.iws
 ```
