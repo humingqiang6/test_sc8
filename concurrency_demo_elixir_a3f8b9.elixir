@@ -1,0 +1,123 @@
+# Elixir Concurrency Example
+# Demonstrates process creation, message passing, and concurrent execution
+
+defmodule ConcurrencyDemo do
+  # Function to simulate work in a process
+  def worker(name, work_time) do
+    IO.puts("Worker #{name} started")
+    :timer.sleep(work_time)
+    IO.puts("Worker #{name} finished after #{work_time}ms")
+    {:ok, name, work_time}
+  end
+
+  # Function to demonstrate sending and receiving messages
+  def message_receiver(name) do
+    receive do
+      {:msg, content, sender} ->
+        IO.puts("#{name} received message: #{content} from PID #{inspect(sender)}")
+        send(sender, {:reply, "Hello from #{name}", self()})
+      after
+        5000 -> 
+          IO.puts("#{name} received no message within 5 seconds")
+    end
+  end
+
+  # Function to demonstrate spawn and message passing
+  def demo_message_passing do
+    IO.puts("\n--- Message Passing Demo ---")
+    
+    # Spawn a process
+    receiver_pid = spawn(__MODULE__, :message_receiver, ["Receiver1"])
+    
+    # Send a message to the spawned process
+    send(receiver_pid, {:msg, "Hello Process!", self()})
+    
+    # Wait for reply
+    receive do
+      {:reply, content, sender} ->
+        IO.puts("Main process received: #{content} from #{inspect(sender)}")
+      after
+        5000 ->
+          IO.puts("Main process received no reply within 5 seconds")
+    end
+  end
+
+  # Function to demonstrate multiple concurrent processes
+  def demo_multiple_processes do
+    IO.puts("\n--- Multiple Processes Demo ---")
+    
+    # Create multiple processes concurrently
+    processes = [
+      spawn(__MODULE__, :worker, ["Process-1", 1000]),
+      spawn(__MODULE__, :worker, ["Process-2", 1500]),
+      spawn(__MODULE__, :worker, ["Process-3", 800]),
+      spawn(__MODULE__, :worker, ["Process-4", 1200])
+    ]
+    
+    # Wait for all processes to complete
+    IO.puts("Waiting for all processes to finish...")
+    :timer.sleep(2000)
+    IO.puts("All processes completed!")
+  end
+
+  # Function to demonstrate processes with links
+  def demo_linked_processes do
+    IO.puts("\n--- Linked Processes Demo ---")
+    
+    # Create a linked process
+    link_result = spawn_link(fn ->
+      IO.puts("Linked process started")
+      :timer.sleep(500)
+      IO.puts("Linked process about to exit with error")
+      exit(:error_demo)
+    end)
+    
+    # Wait a bit to see the linked process run
+    :timer.sleep(1000)
+    
+    # The linked process has exited, but we continue
+    IO.puts("Main process continues after linked process exit")
+  end
+
+  # Function to demonstrate processes with monitors
+  def demo_monitored_processes do
+    IO.puts("\n--- Monitored Processes Demo ---")
+    
+    # Create a monitored process
+    monitored_pid = spawn_monitor(fn ->
+      IO.puts("Monitored process started")
+      :timer.sleep(500)
+      IO.puts("Monitored process exiting")
+      exit(:normal)
+    end)
+    
+    IO.puts("Monitoring process: #{inspect(elem(monitored_pid, 0))}")
+    
+    # Wait for process to exit and receive DOWN message
+    receive do
+      {:DOWN, _ref, :process, pid, reason} ->
+        IO.puts("Monitored process #{inspect(pid)} exited with reason: #{reason}")
+      after
+        2000 ->
+          IO.puts("No DOWN message received within timeout")
+    end
+  end
+
+  # Main function to run all demos
+  def run_all_demos do
+    IO.puts("Starting Elixir Concurrency Demo")
+    IO.puts("=================================")
+    
+    demo_multiple_processes()
+    demo_message_passing()
+    demo_linked_processes()
+    demo_monitored_processes()
+    
+    IO.puts("\nConcurrency demo completed!")
+  end
+end
+
+# Run the demo if this file is executed directly
+if System.get_env("MIX_ENV") != "test" do
+  ConcurrencyDemo.run_all_demos()
+end
