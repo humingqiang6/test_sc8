@@ -1,77 +1,61 @@
 ```
-# TypeScript build artifacts
-*.js
-*.js.map
-*.tsbuildinfo
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.pyc
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
 node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+.julia/
+zig*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
-# Build outputs
-dist/
-build/
-target/
-out/
-lib/
-
-# Python (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-*.so
-*.egg-info/
-.eggs/
-.mypy_cache/
-.pytest_cache/
-.tox/
+# Coverage
+coverage/
+htmlcov/
 .coverage
-coverage.xml
 
-# Compiled files
-*.class
-*.o
-*.a
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.dylib
-*.jar
-*.war
+# Compressed files
 *.zip
-*.tar
 *.gz
+*.tar
 *.tgz
 *.bz2
 *.xz
@@ -91,39 +75,4 @@ coverage.xml
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Gradle
-.gradle/
-build/
-
-# Go
-*.a
-*.o
-*.so
-*.swp
-*~
-
-# Rust
-target/
-Cargo.lock
-
-# Ruby
-*.gem
-*.rbc
-coverage/
-InstalledFiles
-pkg/
-lib/bundler/man/
-*.lock
-.bundle
-vendor/bundle
-vendor/cache
-vendor/gems
-vendor/ruby
-
-# Julia
-julia-*/
-
-# Zig
-zig*/
 ```
