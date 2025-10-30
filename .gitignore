@@ -1,43 +1,60 @@
 ```
-# Julia build artifacts and dependencies
-*.ji
-*.jl.c
-*.jl.o
-*.jl.so
-*.jl.dll
-*.jl.dylib
-*.jl.a
-*.jl.lib
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Julia environments
-.julia/
-Project.toml
-Manifest.toml
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
-# Julia cache and build directories
-.julia_scratch/
-.julia_build/
-.julia_cache/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
-# General Julia patterns
-*.jl~*
-jl_*.c
-jl_*.o
-jl_*.so
-jl_*.dll
-jl_*.dylib
-jl_*.a
-jl_*.lib
+# Editors
+.vscode/
+.idea/
 
-# Julia-specific temp files
-*.jl.tmp
-*.jl.swp
+# System files
+.DS_Store
+Thumbs.db
 
-# Julia documentation build
-docs/build/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Julia package development
-.jlweave/
-.jlpkg/
-.jlenv/
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
