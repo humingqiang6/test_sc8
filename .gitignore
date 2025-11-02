@@ -1,1 +1,1 @@
-Nothing to output - the change list contains only a source code file (.go) which should not be ignored.
+Nothing to output - the change list contains only a shell script file (`check_disk_usage.sh`) which is a source file and should not be ignored.
