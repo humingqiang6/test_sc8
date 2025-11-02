@@ -1,0 +1,4 @@
+This is a sample text file.
+This file contains some sample words.
+Words appear multiple times in this file.
+The word 'sample' appears several times.
