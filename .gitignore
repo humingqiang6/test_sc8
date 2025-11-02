@@ -1,9 +1,5 @@
-```
-# Image files (build artifacts)
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.bmp
-*.webm
+```toml
+# Configuration backup files
+*.toml.bak
+*config*.toml
 ```
