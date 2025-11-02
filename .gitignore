@@ -1,8 +1,1 @@
-```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
-
-# Compressed archives
-*.tar.xz
-
-```
+Nothing should be ignored based on the provided file changes. The added file 'RandomKotlinActivity12900.kt' is a source code file and should not be added to .gitignore.
