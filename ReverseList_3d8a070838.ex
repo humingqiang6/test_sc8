@@ -1,0 +1,20 @@
+defmodule ReverseList do
+  @doc """
+  Reverses a list using recursion.
+  """
+  def reverse_list([]), do: []
+
+  def reverse_list([head | tail]) do
+    reverse_list(tail) ++ [head]
+  end
+
+  # Alternative implementation using an accumulator for better performance
+  def reverse_list_acc(list), do: reverse_list_acc(list, [])
+
+  defp reverse_list_acc([], acc), do: acc
+  defp reverse_list_acc([head | tail], acc), do: reverse_list_acc(tail, [head | acc])
+end
+
+# Example usage:
+# IO.inspect(ReverseList.reverse_list([1, 2, 3, 4, 5]))  # Output: [5, 4, 3, 2, 1]
+# IO.inspect(ReverseList.reverse_list_acc([1, 2, 3, 4, 5]))  # Output: [5, 4, 3, 2, 1]
