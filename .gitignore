@@ -1,7 +1,27 @@
 ```
-# Backup files
-*.bak
+# Compiled and build artifacts
+*.pl~
+*.plx~
+*.plx
+*.plc
 
-# Shell scripts (if they contain sensitive info)
-*.sh
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+\#*\#
 ```
