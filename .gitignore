@@ -1,1 +1,35 @@
-Nothing should be ignored based on the provided file changes. The added file 'cnSnKaqwfJ.kt' is a Kotlin source file, which should be tracked in version control. There are no build artifacts, dependency directories, temporary files, or other items that need to be ignored in the provided change list.
+```
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.auxlock
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Build directories
+build/
+dist/
+```
