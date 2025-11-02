@@ -1,3 +1,7 @@
 ```
-*.sh
+# Generated from file changes
+# Thrift generated files
+*.thrift.g.h
+*.thrift.h
+gen-*/
 ```
