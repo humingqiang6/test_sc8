@@ -1,17 +1,13 @@
-```perl
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
+```
+# Web artifacts
+*.html
 
-# Dependencies
-lib/
-local/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+*.temp
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -24,38 +20,25 @@ local/
 *.swp
 *.swo
 
-# Perl-specific
+# Dependencies
+node_modules/
+venv/
+.venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
-*.o
-*.obj
-*.a
-*.lib
-*.dll.a
-*.def
-*.exp
-*.ilk
-*.pdb
-*.aps
-*.ncb
-*.opt
-*.pl~
-*.plx~
-*.pm~
-*.t~
-*.cgi~
-blib/
-Makefile
-Makefile.old
-*.tar.gz
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compressed files
 *.zip
+*.gz
 *.tar
 *.tgz
 *.bz2
@@ -72,6 +55,7 @@ Makefile.old
 *.Z
 *.lz
 *.lzo
+*.tar.gz
 *.tar.bz2
 *.tar.xz
 *.tar.zst
