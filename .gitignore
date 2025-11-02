@@ -1,5 +1,4 @@
-(button-shadow-style-34782.css is a source file, so no .gitignore needed)
-
-```css
-
+```
+# CI/CD workflows (keeping GitHub workflows)
+!.github/workflows/
 ```

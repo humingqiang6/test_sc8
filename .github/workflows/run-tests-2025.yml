@@ -1,0 +1,51 @@
+name: Run Tests on Push
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+
+    # Set up Java if needed for Java tests
+    - name: Set up JDK
+      uses: actions/setup-java@v4
+      with:
+        java-version: '11'
+        distribution: 'temurin'
+
+    # Set up Node.js if needed for JavaScript tests
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '18'
+        cache: 'npm'
+
+    # Install npm dependencies if package.json exists
+    - name: Install npm dependencies
+      run: npm ci
+      if: ${{ hashFiles('package.json') != '' }}
+
+    # Run Java tests using javac if Java files exist
+    - name: Compile and test Java files
+      run: |
+        if [ -f "Calculator.java" ]; then
+          javac Calculator.java CalculatorAddTest.java
+          java CalculatorAddTest
+        fi
+
+    # Run npm tests if package.json exists
+    - name: Run npm tests
+      run: npm test
+      if: ${{ hashFiles('package.json') != '' }}
+
+    # Run a simple build if build script exists
+    - name: Run build
+      run: npm run build
+      if: ${{ hashFiles('package.json') != '' && hashFiles('package-lock.json') != '' }}
