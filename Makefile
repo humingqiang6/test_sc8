@@ -47,5 +47,9 @@ $(TEST_TARGET): $(TEST_OBJECTS) $(OBJECTS)
 clean:
 	rm -f $(OBJECTS) $(TEST_OBJECTS) $(TARGET) $(TEST_TARGET)
 
+# Save executable name to random file
+save-executable-name:
+	@echo "$(TARGET)" > executable_name_$$(date +%s%N | tail -c 10).txt
+
 # Phony targets
-.PHONY: build test clean
+.PHONY: build test clean save-executable-name
