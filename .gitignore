@@ -1,26 +1,14 @@
 ```
-# Dart tooling
-.dart_tool/
-# Package dependencies
-pubspec.lock
-# Generated files
-*.g.dart
-*.freezed.dart
-# Build outputs
-build/
-dist/
+# VBA specific ignores
+*.vba~
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
 # Logs
 *.log
-# Environment
-.env
-.env.local
-*.env.*
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-# OS
-.DS_Store
-Thumbs.db
 ```
