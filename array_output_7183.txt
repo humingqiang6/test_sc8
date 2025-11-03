@@ -1,0 +1,2 @@
+Array after manipulations:
+banana, cherry, fig, honeydew, date, apple, grape, elderberry
