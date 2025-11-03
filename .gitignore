@@ -1,12 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-# Executables
-max_finder
-# Logs and temp files
-*.tmp
-*.log
-*.swp
-```
+Nothing to output - the added file 'get_processes.ps1' is a PowerShell script file which is source code and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
