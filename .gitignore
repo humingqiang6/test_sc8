@@ -1,43 +1,32 @@
 ```
-# R-specific ignores
-.Rhistory
-.RData
-.Rproj.user/
-*.Rproj
-*.RData
-*.Rds
-*.Rda
-*.rds
-*.rda
-
 # Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-*.out
+*.ex
+*.beam
+*.app
+*.ez
+*.tar.gz
 
 # Dependencies
-lib/
-libs/
-inst/lib/
-src/*.so
-src/*.dll
+deps/
+_build/
+erl_crash.dump
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.Rproj.user/
-.Rhistory
-.DS_Store
-Thumbs.db
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Elixir specific
+mix.lock
 ```
