@@ -1,4 +1,5 @@
 ```
-# Database dump files
-*.sql
+# Test files
+*.test.js
+test_*.js
 ```
