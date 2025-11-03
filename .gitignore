@@ -4,42 +4,34 @@
 __pycache__/
 *.o
 *.obj
-*.class
-*.dll
-*.so
-*.a
-*.exe
-*.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
+# Editors
+.vscode/
+.idea/
 
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-.Python
-*.egg-info/
-.eggs/
-.coverage
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
 htmlcov/
-.mypy_cache/
-.pytest_cache/
-.tox/
+.coverage
 
 # Compressed files
 *.zip
@@ -64,20 +56,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
