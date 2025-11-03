@@ -1,11 +1,11 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-
-# Cache directories
-.cache/
-.node_cache/
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs
 *.log
@@ -13,65 +13,26 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# Dependencies
-node_modules/
-bower_components/
-
-# Build outputs
-dist/
+# Build artifacts
 build/
-target/
-tmp/
-temp/
+dist/
+*.egg-info/
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
+# Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
+# Testing
 .pytest_cache/
 .mypy_cache/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
