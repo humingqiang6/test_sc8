@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.hcl
-```
+Nothing needs to be added to .gitignore for this change list. The file 'grandparent_relations.pl' is a source code file (.pl indicates Perl) and should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would require ignoring.
