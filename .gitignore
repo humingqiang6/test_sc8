@@ -1,7 +1,13 @@
 ```
-# Backup files
-*.bak
+# Compiled and build artifacts
+*.pl~
 
-# Shell scripts (if they contain sensitive info)
-*.sh
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vim/
+*.swp
+*.swo
 ```
