@@ -1,7 +1,1 @@
-```
-# Backup files
-*.bak
-
-# Shell scripts (if they contain sensitive info)
-*.sh
-```
+Nothing to output - the added file 'greeting.adb' is a source code file and should not be ignored.
