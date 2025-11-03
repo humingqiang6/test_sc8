@@ -1,59 +1,36 @@
-```bash
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
-*.exe
-*.dll
+```
+# Julia installation
+julia-*/
+
+# Binary files
 *.so
-*.a
+*.so.*
+*.dll
+*.exe
+*.bin
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# Documentation and compiled assets
+*.html
+*.js
+*.css
+*.ico
+*.svg
+*.tex
+*.pdf
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Julia specific compiled files
+*.ji
+*.cache
 
-# Environment
-.env
-.env.local
-*.env.*
+# Julia stdlib test packages
+julia-*/share/julia/stdlib/*/test/test_packages/
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
+# Compressed files that might be part of Julia distribution
 *.tar
-*.tgz
+*.gz
+*.zip
 *.bz2
 *.xz
-*.7z
-*.rar
 *.zst
 *.lz4
 *.lzh
