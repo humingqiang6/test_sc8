@@ -1,48 +1,35 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-*.js.map
-*.min.js
-*.bundle.js
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
+*.out
+*.bin
+*.obj
+*.o
 
-# Environment
-.env
-.env.local
-*.env.*
+# Simulation and synthesis outputs
+sim/
+syn/
+work/
+lib/
+*.sdf
+*.vvp
+*.ghw
+*.vcd
+*.vpd
+*.fsdb
+*.shm
+*.log
 
-# Editors
-.vscode/
-.idea/
+# Common temp files
+*.tmp
+*.bak
+*.backup
+*~
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.gz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
+# Logs
+*.log
+**/logs/
 ```
