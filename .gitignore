@@ -1,5 +1,40 @@
-```
-*.sh.swp
-*.sh.swo
-*.tmp
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Generated files
+*.py[cod]
+*$py.class
+*$pyc.class
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Pytest
+.pytest_cache/
+
+# MyPy
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
 ```
