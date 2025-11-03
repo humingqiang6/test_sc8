@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `variable_block.hcl` appears to be a source/config file that should be tracked in version control.
+Nothing should be ignored based on the provided file changes. The added file 'aaGbajJqU5.toml' is a source/config file and should not be added to .gitignore.
