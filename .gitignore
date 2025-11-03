@@ -1,1 +1,8 @@
-Nothing to output - the added file 'Jenkinsfile' is a source/config file and should not be ignored.
+```
+# Temporary files
+*.tmp
+*.temp
+
+# Output files from vector_example.py
+**/vector_output_*.txt
+```
