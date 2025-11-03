@@ -1,1 +1,6 @@
-(user_interface_7x9k2m.ts is a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Temp files
+*.tmp
+*.temp
+tmp.*/
+```
