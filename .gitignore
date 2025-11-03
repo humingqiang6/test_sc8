@@ -1,37 +1,16 @@
-```typescript
+```
 # Compiled and build artifacts
-*.js
-*.tsbuildinfo
-dist/
-build/
-coverage/
-
-# Dependencies
-node_modules/
-.pnp.cjs
-.pnp.loader.mjs
+*.asm
+*.o
+*.obj
+*.out
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# TypeScript specific
-*.d.ts
-*.map
 ```
