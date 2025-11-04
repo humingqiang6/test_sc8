@@ -1,36 +1,36 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.solc
+*.bin
+*.abi
+*.json
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Logs
-*.log
-
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-.venv.bak
-pip-log.txt
-pip-delete-this-directory.txt
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+.pytest_cache/
+.mypy_cache/
 
-# Generated files
-*.json
+# Build directories
+build/
+dist/
+target/
 ```
