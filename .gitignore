@@ -1,1 +1,9 @@
-Nothing to ignore - the added file 'hello_world_1761599428.adb' is a source code file (.adb extension is for Ada source files) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
+
+# Temporary files
+*.tmp
+*~
+```
