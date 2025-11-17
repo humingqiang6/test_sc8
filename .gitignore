@@ -1,40 +1,55 @@
 ```
-# Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Compiled and build artifacts
+*.css.map
+*.css.gz
+*.css.br
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# Build artifacts
-dist/
-build/
-*.egg-info/
-.coverage
+# Coverage and testing
 coverage/
 htmlcov/
+.coverage
+*.coverage
 
-# System files
+# Dependency directories
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.nox/
 .DS_Store
 Thumbs.db
 
-# Compressed files
+# Build directories
+dist/
+build/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Compression files
 *.zip
 *.gz
 *.tar
