@@ -1,0 +1,25 @@
+Contagem de palavras - Resultados:
+========================================
+
+algumas              : 1 vezes
+aparece              : 1 vezes
+cada                 : 1 vezes
+como                 : 1 vezes
+cont                 : 1 vezes
+contar               : 2 vezes
+de                   : 1 vezes
+e                    : 1 vezes
+este                 : 1 vezes
+exemplo              : 1 vezes
+m                    : 1 vezes
+o                    : 1 vezes
+palavra              : 1 vezes
+palavras             : 3 vezes
+para                 : 1 vezes
+quantas              : 1 vezes
+repetidas            : 1 vezes
+texto                : 3 vezes
+um                   : 1 vezes
+vamos                : 1 vezes
+ver                  : 1 vezes
+vezes                : 1 vezes
