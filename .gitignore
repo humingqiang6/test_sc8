@@ -1,4 +1,8 @@
 ```
-# Compiled and build artifacts
-*.proto
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
 ```
