@@ -1,7 +1,12 @@
 ```
-# XML files (if they are generated/temporary)
-*.xml
+# Dependencies
+node_modules/
 
-# If purchase_order_12345.xml is a generated file, you might want to ignore all similar files
-# purchase_order_*.xml
+# Editors
+.vscode/
+
+# Environment
+.env
+.env.local
+.env.*
 ```
