@@ -1,4 +1,3 @@
-```
-# CI/CD
-.github/
-```
+Nothing should be ignored in this case, as the added files are source code files (.cpp and .h) without any build artifacts, dependencies, or temporary files in the changes.
+
+Output: (empty)
