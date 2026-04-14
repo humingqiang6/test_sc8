@@ -1,9 +1,4 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
 # Configuration files
-db_config.ini
+config_ied24z65.ini
 ```
