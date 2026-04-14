@@ -1,4 +1,37 @@
-```
-# Compiled and build artifacts
-*.ml
-```
+# Compiled and binary files
+*.swiftmodule
+*.swiftdoc
+*.bc
+*.o
+*.dylib
+*.a
+*.so
+
+# Build artifacts
+build/
+.debug/
+.release/
+DerivedData/
+
+# Dependencies
+Pods/
+Carthage/
+SwiftPM/
+
+# Editor/IDE files
+.xcodeproj/
+.xcworkspace/
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs and cache
+*.log
+xcuserdata/
+playground.xcworkspace/xcuserdata/
+
+# System files
+.DS_Store
+Thumbs.db
