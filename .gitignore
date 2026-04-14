@@ -1,1 +1,38 @@
-(empty)
+```
+# Ada compilation artifacts
+*.adb~
+*.ads~
+*.ali
+*.o
+*.obj
+*.exe
+
+# Build directories
+build/
+dist/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
