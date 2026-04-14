@@ -1,0 +1,33 @@
+# Makefile для компиляции программы на C
+
+CC = gcc
+CFLAGS = -Wall -Wextra -O2
+
+# Имя исполняемого файла
+TARGET = program
+
+# Исходные файлы
+SRCS = main.c
+
+# Объектные файлы
+OBJS = $(SRCS:.c=.o)
+
+# Правило по умолчанию
+all: $(TARGET)
+
+# Компиляция исполняемого файла
+$(TARGET): $(OBJS)
+	$(CC) $(CFLAGS) -o $@ $^
+
+# Компиляция объектных файлов
+%.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
+
+# Очистка
+clean:
+	rm -f $(OBJS) $(TARGET)
+
+# Перекомпиляция
+rebuild: clean all
+
+.PHONY: all clean rebuild
