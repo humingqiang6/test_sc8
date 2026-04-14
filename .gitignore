@@ -1,1 +1,37 @@
-Nothing should be ignored based on the provided file changes. The added file `merge_lists_97188.hs` is a Haskell source code file and should not be ignored.
+# Configuration and deployment files
+*.yml
+*.yaml
+
+# Environment and temporary files
+.env
+.env.local
+*.tmp
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies and build artifacts
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
