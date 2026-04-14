@@ -1,13 +1,22 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
+# R-specific files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rprofile
+.Renviron
+.Rbuildignore
+# Dependencies
+library/
+# Output files
+*.pdf
+*.png
+*.svg
+*.html
+*.md
+# Temp files
 *.tmp
-*.log
-
-# Editors
-.vim/
-*.swp
-*.swo
-```
+*.temp
+# System files
+.DS_Store
+Thumbs.db
